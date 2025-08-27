@@ -1,0 +1,101 @@
+/*Applied to everything*/
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+img {
+    border: 3px solid white;
+    margin: 10px 0 10px 32px; 
+}
+
+/*Id selectors applied to the home page*/
+#home-title {
+    font-size: 50px;
+    margin: 16px 16px 32px 32px;
+}
+#casserole-list {
+    background-color: hsl(29, 80%, 68%);
+}
+#salad-list {
+    background-color: hsl(335, 100%, 80%);
+}
+#pizza-list {
+    background-color: hsl(56, 90%, 78%);
+}
+/*Id selectors applied to the casserole recipe*/
+#casserole-body {
+    background-color: hsl(29, 80%, 88%);
+}
+/*Id selectors applied to the salad recipe*/
+#salad-body {
+    background-color: hsl(335, 100%, 96%);
+}
+/*Id selectors applied to the pizza recipe*/
+#pizza-body {
+    background-color: hsl(56, 90%, 93%);
+}
+
+/*Class selectors applied to the home page*/
+.home-list {
+    padding: 25px;
+    border: 3px solid white;
+}
+.home-link{
+    margin: 5px 0 5px 24px;
+    display: inline-block;
+}
+/*Class selectors applied to the casserole recipe*/
+.casserole-title {
+    background-color: hsl(29, 80%, 58%);
+    padding: 20px 0 20px 32px;
+}
+.casserole-subheading {
+    background-color: hsl(29, 80%, 63%);
+    padding: 3px 0 3px 24px;
+    border-top: 3px solid white;
+}
+.casserole-information {
+    background-color: hsl(29, 80%, 78%);
+    padding: 5px 0 5px 32px;
+}
+.casserole-point {
+    padding: 16px;
+}
+/*Class selectors applied to the salad recipe*/
+.salad-title {
+    background-color: hsl(335, 100%, 72%);
+    padding: 20px 0 20px 32px;
+}
+.salad-subheading {
+    background-color: hsl(335, 100%, 75%);
+    padding: 3px 0 3px 24px;
+    border-top: 3px solid white;
+}
+.salad-information {
+    background-color: hsl(335, 100%, 90%);
+    padding: 5px 0 5px 32px;
+}
+.salad-point {
+    padding: 16px;
+}
+/*Class selectors applied to the pizza recipe*/
+.pizza-title {
+    background-color: hsl(56, 90%, 60%);
+    padding: 20px 0 20px 32px;
+}
+.pizza-subheading {
+    background-color: hsl(56, 90%, 68%);
+    padding: 3px 0 3px 24px;
+    border-top: 3px solid white;
+}
+.pizza-information {
+    background-color: hsl(56, 90%, 83%);
+    padding: 5px 0 5px 32px;
+}
+.pizza-point {
+    padding: 16px;
+}
+
